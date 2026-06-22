@@ -1,0 +1,1 @@
+print('Sistema da Lanchonete iniciado com repositories completos.')
